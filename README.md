@@ -1,20 +1,3 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+Le Patio Mandikhatar is a modern fine-dining restaurant website built to provide customers with a seamless online experience. The platform allows guests to explore the menu, make table reservations, manage bookings, and receive real-time updates, while offering restaurant staff an intuitive admin dashboard for efficiently managing reservations and customer interactions.
 
-# Run and deploy your AI Studio app
-
-This contains everything you need to run your app locally.
-
-View your app in AI Studio: https://ai.studio/apps/b632a44a-4f4a-482e-b399-14f86fe5834c
-
-## Run Locally
-
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+Author= Amrit Sitaula
